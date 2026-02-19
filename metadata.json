@@ -1,0 +1,7 @@
+{
+  "name": "DjiB Taxi - Smart Ride Hailing",
+  "description": "A modern React-based taxi booking application featuring real-time ride tracking, role-based dashboards for customers and drivers, and an AI-powered travel assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
